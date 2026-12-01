@@ -1,0 +1,44 @@
+CBT SMART LEARNING — VERSI APLIKASI (bisa diinstal di laptop & Android)
+=======================================================================
+
+Isi folder ini:
+  index.html             aplikasi (sudah terhubung ke Supabase sekolah)
+  manifest.webmanifest   identitas aplikasi (nama, ikon, warna)
+  sw.js                  service worker (syarat agar bisa diinstal)
+  icons/                 ikon aplikasi
+
+Database TIDAK berubah. Versi Blogger dan versi aplikasi ini memakai data yang sama.
+
+LANGKAH 1 — Online-kan folder ini (gratis, sekali saja)
+  1. Ekstrak file ZIP ini.
+  2. Buka https://app.netlify.com/drop di Chrome laptop.
+  3. Seret folder hasil ekstrak (yang berisi index.html) ke kotak di halaman itu.
+  4. Tunggu beberapa detik, lalu salin alamat yang muncul (berakhiran .netlify.app).
+  5. Buat akun / login Netlify dan klaim situsnya agar tidak terhapus.
+     Nama situs bisa diganti di Site configuration > Change site name
+     (mis. cbt-mtsanda.netlify.app).
+
+LANGKAH 2 — Pasang di laptop / PC (Chrome atau Edge)
+  Buka alamat .netlify.app tadi, lalu klik ikon "Instal" di ujung kanan bilah alamat,
+  atau tombol "Pasang Aplikasi" di halaman login / menu Akun.
+
+LANGKAH 3 — Pasang di HP Android (Chrome)
+  Buka alamat yang sama di Chrome, ketuk menu ⋮ > "Instal aplikasi"
+  (atau tombol "Pasang Aplikasi" di aplikasi). Ikon CBT Smart muncul di layar utama.
+
+MEMPERBARUI APLIKASI
+  Bila ada versi baru, cukup seret folder baru ke halaman situs di Netlify
+  (Deploys > kotak drag and drop). Aplikasi yang sudah terpasang ikut terbarui
+  otomatis saat dibuka dengan internet.
+
+OPSIONAL — File APK Android
+  Setelah situs online, buka https://www.pwabuilder.com, masukkan alamat .netlify.app,
+  pilih Package For Stores > Android > Generate. Hasilnya ZIP berisi file .apk
+  (untuk dipasang langsung) dan .aab (untuk Google Play Store).
+  Agar APK tampil penuh tanpa bilah alamat, unggah juga file assetlinks.json dari
+  paket PWABuilder ke folder .well-known di situs Anda (ikuti petunjuk di paket).
+
+CATATAN
+  - QR Code token memakai alamat aplikasi yang sedang dibuka admin. Buat QR dari
+    alamat yang juga dipakai siswa (Blogger atau .netlify.app).
+  - Aplikasi tetap butuh internet untuk login, mengerjakan, dan menyimpan ujian.
